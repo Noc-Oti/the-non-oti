@@ -21,7 +21,7 @@ export class LoginComponent {
   login() {
       const gmailRegex = /^[a-zA-Z0-9._%+-]+@otitelecom\.com$/;
       if (!gmailRegex.test(this.email)) {
-        this.error = "L'adresse email doit être 'votregmailotitelecom.com'";
+        this.error = "email incorrecte";
         return;
       }
       const passwordRegex = /^(?=.*[a-zA-Z])(?=.*\d)(?=.*[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]).{8,}$/;
